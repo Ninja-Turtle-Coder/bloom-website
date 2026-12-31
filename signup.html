@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bloom | Sign Up</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                ✳ Bloom<span>.</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                    aria-expanded="false" aria-controls="nav-links">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li>
+                    <a href="signup.html" class="nav-button active">
+                        Sign Up
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="signup-section">
+
+            <!-- Left Side -->
+            <div class="signup-info">
+
+                <span class="badge">
+                    YOUR NEXT CHAPTER
+                </span>
+
+                <h1>
+                    Let's Make It
+                    <span>Happen.</span>
+                </h1>
+
+                <p>
+                    A fresh start is just a few clicks away.
+                    Join the Bloom experience today.
+                </p>
+
+                <div class="signup-decoration">
+
+                    <div class="decoration-flower">
+                        ✳
+                    </div>
+
+                    <p>Good Things Grow Here ✨</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Sign Up Form -->
+            <div class="signup-form-container">
+
+                <span class="badge">GET STARTED</span>
+
+                <h2>Create Your Account</h2>
+
+                <p>
+                    Fill in your details below to join us.
+                </p>
+
+
+                <form id="signup-form" novalidate>
+
+                    <!-- Name -->
+                    <div class="form-group">
+
+                        <label for="name">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                            minlength="2"
+                        >
+
+                        <small class="error" id="name-error"></small>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="you@example.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <small class="error" id="email-error"></small>
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <div class="password-container">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="At least 8 characters"
+                                autocomplete="new-password"
+                                minlength="8"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="toggle-password"
+                                aria-label="Show password"
+                            >
+                                Show
+                            </button>
+
+                        </div>
+
+                        <small class="error" id="password-error"></small>
+
+                    </div>
+
+
+                    <!-- Checkbox -->
+                    <div class="checkbox-group">
+
+                        <input
+                            type="checkbox"
+                            id="agree"
+                            required
+                        >
+
+                        <label for="agree">
+                            I agree to join this demo experience.
+                        </label>
+
+                    </div>
+
+                    <small class="error" id="agree-error"></small>
+
+
+                    <!-- Submit -->
+                    <button type="submit" class="btn submit-btn">
+                        Create Account →
+                    </button>
+
+
+                    <!-- Message -->
+                    <div
+                        id="form-message"
+                        class="form-message"
+                        role="status"
+                        aria-live="polite"
+                    ></div>
+
+                </form>
+
+                <p class="form-note">
+                    Demo only. No information is sent or stored.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div class="footer-content">
+
+            <h3>✳ Bloom.</h3>
+
+            <p>Made for brighter beginnings.</p>
+
+            <p>&copy; <span class="year"></span> Bloom</p>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
